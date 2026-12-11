@@ -1,33 +1,35 @@
-# Weather-checker-API-Based-Html-CSS-Java-included-Real-Time-date-and-with-the-colour-picker-
+# Weather Checker
 
-Weather Checker (API-Based)
+A single-page weather dashboard built with HTML, CSS, and JavaScript. It fetches current conditions from WeatherAPI and also includes a small sticky-notes panel with color choices and PDF export.
 
-Weather Checker is a responsive web application built using HTML, CSS, and JavaScript that provides real-time weather information for any selected location. The application uses a Weather API to fetch live weather data, including temperature, weather conditions, humidity, wind speed, and local time.
+## Contents
 
-The project features a modern and user-friendly interface with a real-time clock and date display, allowing users to view current information instantly. A built-in color picker enables users to customize the application’s appearance by changing the background color according to their preference.
+- [Features](#features)
+- [Run locally](#run-locally)
+- [API key and privacy](#api-key-and-privacy)
+- [Live demo](#live-demo)
 
-Key Features
+## Features
 
-* Real-time weather data using Weather API
-* Current temperature and weather condition display
-* Humidity and wind speed information
-* Automatic location detection using GPS
-* Real-time date and clock
-* Interactive color picker for theme customization
-* Responsive design for desktop and mobile devices
-* Clean and modern user interface
-* Dynamic weather updates based on selected city
+- Look up current weather by a selected city and view temperature, condition, humidity, and wind details.
+- Configure a WeatherAPI key in the app; the key is saved in browser `localStorage`.
+- Show a live clock and date and customize the page theme.
+- Use the built-in notes panel and export notes to PDF.
 
-Technologies Used
+## Run locally
 
-* HTML5
-* CSS3
-* JavaScript (ES6)
-* Weather API
-* Geolocation API
+No build step or package installation is required. From the repository root, start a static server:
 
-Project Objective
+```sh
+python3 -m http.server 8000
+```
 
-The objective of this project is to provide users with accurate weather information in a simple and visually appealing interface while demonstrating API integration, responsive web design, and JavaScript-based dynamic content management.
+Open [http://localhost:8000/WeatherCheckerProject.html](http://localhost:8000/WeatherCheckerProject.html).
 
-if you want to check the website visit: https://styleweather.netlify.app/
+## API key and privacy
+
+Live weather lookup requires a [WeatherAPI](https://www.weatherapi.com/) key. Enter it using the app's **Key Settings** control. The key is stored in this browser's local storage; avoid using a private key on a shared device or publishing it in the source. Weather requests are sent to WeatherAPI. Notes are stored locally in the browser.
+
+## Live demo
+
+[Open Weather Checker](https://styleweather.netlify.app/)
